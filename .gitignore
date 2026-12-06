@@ -1,4 +1,4 @@
-
+cat > .gitignore <<'EOF'
 # macOS
 .DS_Store
 .AppleDouble
@@ -82,4 +82,27 @@ dmypy.json
 .spyproject
 .ropeproject
 tempCodeRunnerFile.py
+
+# Medical image datasets - DO NOT UPLOAD
+/Pneumonia_Dataset/
+/TB_dataset/
+/MontgomerySet/
+/mongo_tb/
+/shehzan_tb/
+
+# Clinical information and annotations
+**/ClinicalReadings/
+**/ManualMask/
+**/Clinical_Readings/
+**/Annotations/
+
+# Dataset archives and image files
+*.zip
+
+# Patient-related reports and audit files
+all_clinical_reports*.csv
+duplicate_report.csv
+flagged_tb_reports.csv
+*_clinical_label_audit.csv
+*_active_tb_label_audit*.csv
 EOF
